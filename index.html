@@ -1,0 +1,320 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ADAM SHOP | المتجر الإلكتروني</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #080808;
+  color: white;
+  overflow-x: hidden;
+}
+
+:root {
+  --gold: #ffc400;
+  --gold2: #ffec91;
+  --black: #080808;
+}
+
+header {
+  background: linear-gradient(135deg,#17130a,#050505);
+  border-bottom: 1px solid #a77c00;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  font-size: 30px;
+  font-weight: 900;
+  color: var(--gold);
+  text-shadow: 0 0 15px #ffb700;
+  letter-spacing: 2px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+.hero {
+  min-height: 480px;
+  padding: 90px 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(ellipse at center,#594000 0%,#171000 35%,#080808 75%);
+}
+
+.crown {
+  font-size: 65px;
+  filter: drop-shadow(0 0 20px #ffc400);
+}
+
+.hero h1 {
+  font-size: clamp(42px,8vw,75px);
+  color: var(--gold);
+  text-shadow: 0 5px 0 #694900, 0 0 30px #ffb700;
+  margin: 15px 0;
+}
+
+.hero h2 {
+  font-size: 28px;
+  letter-spacing: 5px;
+  text-shadow: 0 0 15px white;
+}
+
+.hero p {
+  margin: 20px 0;
+  color: #ddd;
+  line-height: 1.8;
+}
+
+.btn {
+  display: inline-block;
+  background: linear-gradient(135deg,#fff1a6,#d69b00,#ffdf52);
+  color: #171000;
+  padding: 14px 28px;
+  border-radius: 30px;
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: 0 0 20px #d69b00;
+  transition: .3s;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  transform: translateY(-5px) scale(1.04);
+  box-shadow: 0 0 35px #ffc400;
+}
+
+section {
+  padding: 65px 7%;
+}
+
+.section-title {
+  text-align: center;
+  color: var(--gold);
+  font-size: 32px;
+  margin-bottom: 35px;
+  text-shadow: 0 0 15px #a87900;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 25px;
+}
+
+.card {
+  background: linear-gradient(145deg,#222,#0d0d0d);
+  border: 1px solid #846000;
+  border-radius: 18px;
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: 0 10px 25px #000;
+  transition: .35s;
+}
+
+.card:hover {
+  transform: translateY(-10px) rotateX(3deg);
+  border-color: var(--gold);
+  box-shadow: 0 10px 35px #9d710044;
+}
+
+.card .emoji {
+  font-size: 55px;
+  margin-bottom: 20px;
+  filter: drop-shadow(0 0 12px #e6a900);
+}
+
+.card h3 {
+  color: var(--gold);
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: #bbb;
+  line-height: 1.7;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.about {
+  text-align: center;
+  background: linear-gradient(135deg,#171208,#080808);
+  border-top: 1px solid #574000;
+  border-bottom: 1px solid #574000;
+}
+
+.about p {
+  max-width: 650px;
+  margin: auto;
+  color: #ccc;
+  line-height: 2;
+}
+
+.contact {
+  text-align: center;
+}
+
+.contact p {
+  margin: 15px 0;
+  color: #ddd;
+}
+
+footer {
+  padding: 25px;
+  text-align: center;
+  background: #030303;
+  border-top: 1px solid #765600;
+  color: #aaa;
+  line-height: 2;
+}
+
+footer span {
+  color: var(--gold);
+}
+
+@media(max-width:600px) {
+  header {
+    justify-content: center;
+  }
+  nav {
+    text-align: center;
+  }
+  nav a {
+    display: inline-block;
+    margin: 8px;
+  }
+  .hero {
+    min-height: 400px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">👑 ADAM SHOP</div>
+  <nav>
+    <a href="#home">الرئيسية</a>
+    <a href="#products">الخدمات</a>
+    <a href="#about">من نحن</a>
+    <a href="#contact">اتصل بنا</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <div class="crown">👑</div>
+  <h1>ADAM SHOP</h1>
+  <h2>PREMIUM STORE</h2>
+  <p>
+    مرحباً بك في متجر ADAM SHOP<br>
+    وجهتك الأولى للألعاب والحسابات الرقمية
+  </p>
+  <a href="#products" class="btn">اكتشف خدماتنا</a>
+</div>
+
+<section id="products">
+  <h2 class="section-title">✦ خدماتنا ✦</h2>
+
+  <div class="products">
+
+    <div class="card">
+      <div class="emoji">🔥</div>
+      <h3>FREE FIRE</h3>
+      <p>شحن جواهر فري فاير وعروض متنوعة.</p>
+      <button class="btn" onclick="order('شحن Free Fire')">اطلب الآن</button>
+    </div>
+
+    <div class="card">
+      <div class="emoji">⚽</div>
+      <h3>PES / eFOOTBALL</h3>
+      <p>شحن وعروض خاصة بلعبة بيس.</p>
+      <button class="btn" onclick="order('شحن PES')">اطلب الآن</button>
+    </div>
+
+    <div class="card">
+      <div class="emoji">🎬</div>
+      <h3>NETFLIX</h3>
+      <p>حسابات واشتراكات نتفليكس.</p>
+      <button class="btn" onclick="order('حساب Netflix')">اطلب الآن</button>
+    </div>
+
+    <div class="card">
+      <div class="emoji">🎵</div>
+      <h3>SPOTIFY</h3>
+      <p>حسابات واشتراكات سبوتيفاي.</p>
+      <button class="btn" onclick="order('حساب Spotify')">اطلب الآن</button>
+    </div>
+
+  </div>
+</section>
+
+<section class="about" id="about">
+  <h2 class="section-title">من نحن؟</h2>
+  <p>
+    ADAM SHOP متجر متخصص في الخدمات الرقمية،
+    وشحن الألعاب وبيع الحسابات والاشتراكات.
+    هدفنا تقديم تجربة سهلة وسريعة لزبنائنا.
+    شكراً على ثقتكم بنا ❤️
+  </p>
+</section>
+
+<section class="contact" id="contact">
+  <h2 class="section-title">تواصل معنا</h2>
+  <p>📱 WhatsApp: 0651250517</p>
+  <p>📱 WhatsApp: 0633123144</p>
+  <p>📸 Instagram: adam_shop._1</p>
+
+  <a class="btn" href="https://wa.me/212651250517">
+    تواصل عبر WhatsApp
+  </a>
+  <br><br>
+  <a class="btn" href="https://instagram.com/adam_shop._1">
+    Instagram
+  </a>
+</section>
+
+<footer>
+  <span>👑 ADAM SHOP</span><br>
+  جميع الحقوق محفوظة © 2026
+</footer>
+
+<script>
+function order(product) {
+  const message = "السلام عليكم ADAM SHOP، بغيت نطلب: " + product;
+  const url = "https://wa.me/212651250517?text=" +
+              encodeURIComponent(message);
+  window.open(url, "_blank");
+}
+</script>
+
+</body>
+</html>
